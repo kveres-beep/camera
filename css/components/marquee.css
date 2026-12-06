@@ -1,0 +1,11 @@
+/* ---------- Marquee ---------- */
+.marquee {
+  height: calc(43 * var(--u)); min-height: 28px;
+  background: var(--red); color: var(--marquee-text);
+  font-family: var(--font-mono);
+  font-size: max(var(--fl-16), calc(16 * var(--u)));
+  overflow: hidden; display: flex; align-items: center;
+}
+.marquee__track { display: flex; width: max-content; animation: marquee 48s linear infinite; }
+.marquee__group { display: flex; flex-shrink: 0; white-space: pre; }
+@keyframes marquee { to { transform: translateX(-50%); } }

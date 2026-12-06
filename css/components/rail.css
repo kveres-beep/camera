@@ -1,0 +1,21 @@
+/* ---------- Scroll progress + side section rail ---------- */
+.progress { position: fixed; left: 0; right: 0; top: 0; height: 3px; z-index: 70; pointer-events: none; }
+.progress span { display: block; height: 100%; width: 100%; background: var(--red); transform-origin: left; transform: scaleX(0); }
+
+.rail { position: fixed; right: 20px; top: 50%; translate: 0 -50%; z-index: 55; display: none; }
+.rail ol { list-style: none; margin: 0; padding: 0; display: grid; gap: 6px; justify-items: end; }
+.rail li { position: relative; }
+.rail a {
+  display: flex; align-items: center; padding: 4px 0;
+  font: 400 12px var(--font-mono); color: var(--gray); transition: color 0.25s;
+}
+.rail__t { position: absolute; right: 100%; margin-right: 12px; padding: 3px 8px; background: var(--white); border-radius: 4px; opacity: 0; pointer-events: none; translate: 6px 0; transition: opacity 0.25s, translate 0.25s var(--ease); white-space: nowrap; }
+.rail__n::after { content: ""; display: inline-block; width: 14px; height: 2px; margin-left: 8px; vertical-align: middle; background: currentColor; transition: width 0.3s var(--ease); }
+.rail a:hover, .rail a:focus-visible { color: var(--ink); }
+.rail a:hover .rail__t, .rail a:focus-visible .rail__t { opacity: 1; translate: 0 0; }
+.rail a.is-active { color: var(--red); }
+.rail a.is-active .rail__n::after { width: 28px; }
+
+/* only where the side margins are wide enough to hold it */
+@media (min-width: 1280px) { .rail { display: block; } }
+@media (prefers-reduced-motion: reduce) { .rail__t, .rail__n::after { transition: none; } }

@@ -1,0 +1,5 @@
+/* ---------- FAQ ---------- */
+.faq__grid { display: grid; grid-template-columns: repeat(2, calc(626 * var(--u))); column-gap: calc(154 * var(--u)); grid-auto-rows: calc(180 * var(--u)); }
+.faq__item h3 { font-weight: 600; color: var(--red); font-size: max(var(--fl-28), calc(28 * var(--u))); transition: transform 0.4s var(--ease); }
+.faq__item p { margin-top: calc(14 * var(--u)); font-size: max(var(--fl-16), calc(16 * var(--u))); }
+.faq__item:hover h3 { transform: translateX(calc(8 * var(--u))); }

@@ -1,0 +1,18 @@
+/* ---------- Footer ---------- */
+.footer { margin-top: 0; overflow: hidden; }
+.footer__cols { display: grid; grid-template-columns: repeat(4, 1fr); gap: calc(24 * var(--u)); z-index: 3; }
+.footer__label { font-family: var(--font-mono); color: var(--red); font-size: max(var(--fl-16), calc(16 * var(--u))); margin-bottom: calc(6 * var(--u)); }
+.footer__text { color: var(--red); font-size: max(var(--fl-24), calc(24 * var(--u))); }
+.footer__text a { background: linear-gradient(currentColor, currentColor) 0 100% / 0 1px no-repeat; transition: background-size 0.35s var(--ease); }
+.footer__text a:hover { background-size: 100% 1px; }
+.footer__wordmark {
+  z-index: 1; white-space: nowrap; font-weight: 600; font-size: calc(340 * var(--u)); line-height: normal;
+  background: linear-gradient(180deg, #e5333a 4%, #f5c6cb 51%, #d9f0f6 80%);
+  -webkit-background-clip: text; background-clip: text; color: transparent; -webkit-text-fill-color: transparent;
+  user-select: none;
+}
+.footer__bg {
+  /* full-bleed: spans the whole viewport, not just the centred stage */
+  position: absolute; z-index: 2; left: calc(50% - 50vw); top: 0;
+  width: 100vw; height: auto; max-width: none; pointer-events: none;
+}

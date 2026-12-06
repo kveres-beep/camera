@@ -1,0 +1,28 @@
+/* ---------- Anatomy ---------- */
+.anatomy__intro { font-family: var(--font-mono); font-size: max(var(--fl-24), calc(24 * var(--u))); }
+.anatomy__leaders { aspect-ratio: 1728 / 1094; pointer-events: none; overflow: visible; }
+.callouts { display: contents; }
+.callout {
+  display: grid; grid-template-columns: calc(36 * var(--u)) 1fr; align-content: start;
+  column-gap: 0; row-gap: calc(6 * var(--u));
+}
+.callout__num { font-family: var(--font-mono); color: var(--red); font-size: max(var(--fl-16), calc(16 * var(--u))); padding-top: 0.45em; }
+.callout__title { font-weight: 600; color: var(--red); font-size: max(var(--fl-24), calc(24 * var(--u))); transition: transform 0.4s var(--ease); }
+.callout__text { grid-column: 2; max-width: calc(300 * var(--u)); font-size: max(var(--fl-20), calc(20 * var(--u))); }
+.leader path { fill: none; stroke: var(--red); stroke-width: 1.5; stroke-dasharray: 1400; stroke-dashoffset: 1400; transition: stroke-width 0.25s; }
+.leader circle { fill: var(--red); opacity: 0; transform-box: fill-box; transform-origin: center; transition: opacity 0.4s 0.9s, transform 0.3s var(--ease-bounce); }
+.anatomy__leaders.is-visible .leader path { stroke-dashoffset: 0; transition: stroke-dashoffset 1.3s var(--ease), stroke-width 0.25s; }
+.anatomy__leaders.is-visible .leader circle { opacity: 1; }
+.anatomy:has(.callout[data-n="1"]:hover) .leader[data-n="1"] path,
+.anatomy:has(.callout[data-n="2"]:hover) .leader[data-n="2"] path,
+.anatomy:has(.callout[data-n="3"]:hover) .leader[data-n="3"] path,
+.anatomy:has(.callout[data-n="4"]:hover) .leader[data-n="4"] path,
+.anatomy:has(.callout[data-n="5"]:hover) .leader[data-n="5"] path,
+.anatomy:has(.callout[data-n="6"]:hover) .leader[data-n="6"] path { stroke-width: 3.5; }
+.callout:hover .callout__title { transform: translateX(calc(6 * var(--u))); }
+.anatomy:has(.callout[data-n="1"]:hover) .leader[data-n="1"] circle,
+.anatomy:has(.callout[data-n="2"]:hover) .leader[data-n="2"] circle,
+.anatomy:has(.callout[data-n="3"]:hover) .leader[data-n="3"] circle,
+.anatomy:has(.callout[data-n="4"]:hover) .leader[data-n="4"] circle,
+.anatomy:has(.callout[data-n="5"]:hover) .leader[data-n="5"] circle,
+.anatomy:has(.callout[data-n="6"]:hover) .leader[data-n="6"] circle { transform: scale(1.9); }

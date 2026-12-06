@@ -1,0 +1,25 @@
+/* ---------- Note (paper with binder clip) ---------- */
+.note { width: calc(428 * var(--u)); height: calc(340 * var(--u)); }
+.note__paper {
+  position: absolute; inset: 0;
+  background: var(--white); border-radius: calc(6 * var(--u));
+  box-shadow: var(--shadow-card);
+  transition: transform 0.5s var(--ease-bounce);
+}
+.note__label {
+  position: absolute; left: calc(56 * var(--u)); top: calc(32 * var(--u));
+  font-family: var(--font-mono); color: var(--gray);
+  font-size: max(var(--fl-24), calc(24 * var(--u)));
+}
+.note__title {
+  position: absolute; right: calc(32 * var(--u)); bottom: calc(32 * var(--u));
+  text-align: right; font-weight: 600;
+  font-size: max(var(--fl-36), calc(36 * var(--u)));
+}
+.note__clip {
+  /* Figma: clip centre at (42, 178) on the 428 x 340 paper, 285 px long, tilted 3.17deg */
+  position: absolute;
+  left: calc((42 - 142.5) * var(--u)); top: calc((178 - 103) * var(--u));
+  width: calc(285 * var(--u)); height: auto;
+  rotate: -3.17deg; pointer-events: none;
+}

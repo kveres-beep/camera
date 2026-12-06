@@ -1,0 +1,3 @@
+/* ---------- Hero ---------- */
+.hero__intro { font-size: max(var(--fl-20), calc(20 * var(--u))); }
+.tags { display: flex; gap: calc(26 * var(--u)); }

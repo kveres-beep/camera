@@ -1,0 +1,11 @@
+/* ---------- Stats ---------- */
+.stats__grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: calc(24 * var(--u)); }
+.stat__value {
+  color: var(--red); font-weight: 400;
+  font-size: calc(112 * var(--u)); min-height: 1em;
+  letter-spacing: -0.04em; white-space: nowrap;
+  transition: transform 0.5s var(--ease);
+}
+.stat__label { font-size: max(var(--fl-20), calc(20 * var(--u))); }
+.stat__note { font-family: var(--font-mono); color: var(--gray); font-size: max(var(--fl-16), calc(16 * var(--u))); margin-top: calc(8 * var(--u)); }
+.stat:hover .stat__value { transform: translateY(calc(-8 * var(--u))); }

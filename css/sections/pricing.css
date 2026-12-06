@@ -1,0 +1,17 @@
+/* ---------- Pricing ---------- */
+.price {
+  width: calc(686 * var(--u)); height: calc(610 * var(--u));
+  background: var(--paper); border-radius: calc(6 * var(--u)); box-shadow: var(--shadow-card);
+  transition: transform 0.5s var(--ease), box-shadow 0.5s;
+}
+.price__clip {
+  /* the clip image is horizontal; rotated 90deg it fills a 140 x 200 box at (24, -70) */
+  position: absolute; left: calc(-6 * var(--u)); top: calc(-42 * var(--u));
+  width: calc(200 * var(--u)); height: auto; rotate: 90deg; pointer-events: none;
+}
+.price__label { font-family: var(--font-mono); color: var(--gray); font-size: max(var(--fl-24), calc(24 * var(--u))); }
+.price__name { font-weight: 600; font-size: max(var(--fl-36), calc(36 * var(--u))); }
+.price__amount { letter-spacing: -0.04em; font-weight: 400; color: var(--red); font-size: calc(112 * var(--u)); }
+.price__title { font-weight: 600; font-size: max(var(--fl-28), calc(28 * var(--u))); }
+.price__list { font-size: max(var(--fl-20), calc(20 * var(--u))); display: grid; gap: calc(12 * var(--u)); }
+.price:hover { transform: translateY(calc(-10 * var(--u))); box-shadow: 0 calc(40 * var(--u)) calc(60 * var(--u)) calc(-10 * var(--u)) rgba(0, 26, 51, 0.22); }

@@ -1,0 +1,36 @@
+/* ---------- Buttons ---------- */
+.btn {
+  display: inline-flex; align-items: center; justify-content: center; gap: 0.6em;
+  border: 0; border-radius: var(--r-pill);
+  text-align: center; white-space: nowrap;
+  transition: background-color 0.25s, transform 0.25s var(--ease), box-shadow 0.25s;
+}
+.btn:active { transform: scale(0.96); }
+.btn--dark {
+  height: calc(54 * var(--u)); min-height: 40px;
+  padding: 0 calc(32 * var(--u));
+  background: var(--ink); color: var(--paper);
+  font-size: max(var(--fl-20), calc(20 * var(--u)));
+}
+.btn--dark:hover { background: var(--red); transform: translateY(-2px); }
+.btn--red {
+  padding: calc(14 * var(--u)) calc(28 * var(--u));
+  background: var(--red); color: var(--white);
+  font-family: var(--font-mono);
+  font-size: max(var(--fl-16), calc(16 * var(--u)));
+}
+.btn--red:hover { background: var(--red-dark); transform: translateY(-3px); box-shadow: 0 10px 24px -8px rgba(229, 51, 58, 0.6); }
+.btn--block { display: flex; width: 100%; padding: 16px 28px; font-size: 14px; }
+.btn[disabled] { opacity: 0.4; pointer-events: none; }
+
+.tag {
+  display: inline-block;
+  padding: calc(9 * var(--u)) calc(18 * var(--u));
+  background: var(--white); color: var(--red);
+  border-radius: var(--r-pill);
+  font-family: var(--font-mono);
+  font-size: max(var(--fl-16), calc(16 * var(--u)));
+  white-space: nowrap;
+  transition: background-color 0.25s, color 0.25s, transform 0.25s var(--ease);
+}
+.tag:hover { background: var(--red); color: var(--white); transform: translateY(-2px); }
